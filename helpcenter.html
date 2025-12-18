@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+    
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500&display=swap');
+/****************Home Section****************/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+    box-sizing: border-box;
+}
+
+
+ h1{
+    text-align: center;
+    font-size: 30px;
+ }
+
+ header {
+    background-color: #fff; 
+    padding: 0px 0; 
+}
+
+h3 {
+    color: #FF4545;
+}
+a{
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.navbar{
+    width: 90%;
+    padding: 30px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px; 
+    height: auto; 
+    
+}
+
+.brand-img {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    height: 100px;
+}
+
+.brand-img img {
+    width: 150px; 
+    height: auto; 
+  
+}
+.search-bar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #000;
+
+}
+
+.search-bar input {
+    padding: 8px;
+    border-radius: 5px;
+    margin-right: 10px;
+    background: transparent;
+    color: #000;
+    border: 0;
+    outline: none;
+    
+}
+.search-bar i {
+    font-size: 24px;
+    color: #000; 
+}
+
+.navbar {
+    width: 90%;
+    padding: 0 30px; 
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 20px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 15px;
+}
+li a:hover{
+    background: #fff;
+    transition: 0.6s;
+}
+.navbar a:hover{
+    color: #FF4545;
+}
+
+.help-container {
+    width: 45%;
+    margin: 3% auto;
+    padding: 20px;
+}
+
+.help-container p{
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+
+.help-container h1 {
+    text-align: center;
+    color: #000;
+}
+.help-container h2 {
+    color: #000;
+    font-size: 19px;
+}
+
+.help-container {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+.foot-container{
+	max-width: 1170px;
+	margin:auto;
+}
+.row{
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.footer{
+	background-color: #1E1C1C;
+    padding: 70px 0;
+    position: relative;
+}
+
+
+.footer-col{
+   width: 25%;
+   padding: 0 15px;
+}
+.footer-col h4{
+	font-size: 18px;
+	color: #ffffff;
+	text-transform: capitalize;
+	margin-bottom: 35px;
+	font-weight: 400;
+	position: relative;
+}
+.footer-col h4::before{
+	content: '';
+	position: absolute;
+	left:0;
+	bottom: -10px;
+	background-color: #FF4545;
+	height: 2px;
+	box-sizing: border-box;
+	width: 50px;
+}
+.footer-col ul li:not(:last-child){
+	margin-bottom: 10px;
+}
+.footer-col ul li a{
+	text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    font-weight: 300;
+    font-size: 17px;
+    padding: 15px;
+}
+.footer-col ul li a:hover {
+    background: transparent;
+    transition: 0.6s;
+    color: #FF4545;
+   
+}
+
+.footer-col .social-links a{
+	display: inline-block;
+	height: 40px;
+	width: 40px;
+	background-color: rgba(255,255,255,0.2);
+	margin:0 10px 10px 0;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 50%;
+	color: #ffffff;
+	transition: all 0.5s ease;
+}
+.footer-col .social-links a:hover{
+	color: #24262b;
+	background-color: #ffffff;
+}
+
+ .newsletter-form form{
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 50px;
+    background: transparent;
+}
+
+.newsletter-form form i{
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.newsletter-form form input{
+    width: 100%;
+    background: transparent;
+    color: #ccc;
+    border: 0;
+    outline: none;
+}
+
+.newsletter-form form button1{
+    background: transparent;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+
+}
+
+.newsletter-form form button1 i{
+    font-size: 16px;
+    color: #ccc;
+
+}
+
+.newsletter-form form button1 a i:hover {
+    background: transparent;
+    transition: 0.6s;
+    color: #FF4545;
+}
+
+.footer-iconTop {
+    position: absolute;
+    top: 10px; 
+    right: 10px; 
+}
+
+.footer-iconTop a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    background: #FF4545;
+    border-radius: 12px;
+    transition: .5s ease;
+}
+
+.footer-iconTop a:hover {
+    box-shadow: 0 0 16px #FF4545;
+}
+
+.footer-iconTop a i {
+    font-size: 15px;
+    color: black;
+}
+
+.copyright{
+    color: #fff;
+}
+    </style>
+</head>
+<body>
+    <header> 
+        <div class="navbar">
+         <div class="logo">
+             <img src="imga/Utopian-removebg-preview.png" alt="LUXURY Logo">
+         </div>
+
+             <ul>
+                 <li><a href="Carhome.html" class="active">Home</a></li>
+                 <li><a href="shop.html">Shop</a></li>
+                 <li><a href="Company.html">Company</a></li>
+                 <li><a href="signup.html">Sign up</a></li>
+                         
+             </ul>
+             <div class="search-bar">
+                 <input type="text" placeholder="Search...">
+                 <i class='bx bx-search-alt-2'></i>
+             </div>
+         </div>
+     </header>
+
+     <div class="help-container">
+        <h1>Help Center</h1>
+        <p></p>
+        <br>
+        <h2>Vehicle Sales:</h2>
+        <ul>
+            <li>Explore our range of high-quality vehicles, including sedans, SUVs, trucks, and electric vehicles.</li>
+            <li>Schedule a test drive to experience our vehicles firsthand.</li>
+            <li>Learn about special promotions and financing options available for your purchase.</li>
+        </ul>
+        <br>
+        <h2></h2>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+        <br>
+        <h2>Service & Maintenance:</h2>
+        <ul>
+            <li>Schedule routine maintenance appointments to keep your vehicle in optimal condition.</li>
+            <li>Access our skilled technicians for repairs and diagnostics.</li>
+            <li>Stay informed about recalls or service campaigns related to your vehicle.</li>
+        </ul>
+        <br>
+        <h2>Technical Support:</h2>
+        <ul>
+            <li>Receive assistance with troubleshooting technical issues or inquiries about vehicle features.</li>
+            <li>Access user manuals and guides for your vehicle's operation and maintenance.</li>
+            <li>Connect with our technical support team for personalized assistance.</li>
+        </ul>
+        <br>
+        <h2>Financing & Insurance:</h2>
+        <ul>
+            <li>Learn about financing options tailored to your needs, including leasing and loan programs.</li>
+            <li>Get guidance on insurance coverage and options for protecting your investment.</li>
+            <li></li>
+        </ul>
+        <br>
+        <h2>Online Resources: </h2>
+        <ul>
+            <li>Explore our website for FAQs, vehicle specifications, and service scheduling tools.</li>
+            <li></li>
+            <li></li>
+        </ul>
+        <br>
+        <h2>Social Media: </h2>
+        <ul>
+            <li>Follow us on Facebook, Twitter, and Instagram for updates, promotions, and customer stories.</li>
+            <li></li>
+        </ul>
+        <br>
+        <h2>Feedback:</h2>
+        <ul>
+            <li>Your satisfaction is our priority. We value your feedback and encourage you to share your thoughts and suggestions with us. Together, we can continue to improve and enhance your experience with Utopian Pegasus Automotive.</li>
+            <li>Thank you for choosing Utopian Pegasus Automotive. We're here to help you every step of the way!</li>
+        </ul>
+
+        <p></p>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="-foot-container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="Contactform.html">Contact us</a></li>
+                        <li><a href="terms$conditions.html">Terms of Service</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                <ul>
+                <li><a href="HIW.html">how it Works?</a></li>   
+                <li><a href="Faqs.html">FAQS</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="helpcenter.html">Help Center</a></li>
+                        <li><a href="#"></a></li>
+                        <li><a href="#"></a></li>
+                        <li><a href="#"></a></li>
+                    </ul>
+                </div>
+                  
+                <div class="footer-col">
+                  
+                    <div class="newsletter-form">
+                        <h4>Subscribe to Our Newsletter</h4>
+                        <form action="#" method="post">
+                            <i class='bx bxs-envelope'></i>
+                            <input type="email" name="email" placeholder="Your Email Address" required>
+                            <button1 type="submit"><a><i class='bx bx-right-arrow-alt' ></i></a></i></button1>
+                        </form>
+                    </div>
+                    <h4>Follow Us</h4>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+
+        </div>
+   </footer>
+</body>
+</html>

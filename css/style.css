@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap');
+
+/* Global Resets and Base Styles */
+:root {
+    --primary-color: #FF4545;
+    --dark-bg: #1E1C1C;
+    --text-light: #ffffff;
+    --text-dark: #000000;
+    --text-muted: #ccc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    color: #444;
+    background-color: #f3f3f3;
+}
+
+section {
+    min-height: 100vh;
+    padding: 50px 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-dark);
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+}
+
+h3 {
+    color: var(--primary-color);
+}
+
+/* Header and Navigation */
+header {
+    background-color: var(--text-light);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    width: 90%;
+    padding: 0 30px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 13px;
+    padding: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: var(--primary-color);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--text-dark);
+}
+
+.search-bar input {
+    padding: 8px;
+    background: transparent;
+    color: var(--text-dark);
+    border: 0;
+    outline: none;
+}
+
+.search-bar i {
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--dark-bg);
+    padding: 70px 0;
+    position: relative;
+    color: var(--text-light);
+}
+
+.foot-container {
+    max-width: 1170px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    width: 25%;
+    padding: 0 15px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    color: var(--text-light);
+    text-transform: capitalize;
+    margin-bottom: 35px;
+    font-weight: 400;
+    position: relative;
+}
+
+.footer-col h4::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: var(--primary-color);
+    height: 2px;
+    box-sizing: border-box;
+    width: 50px;
+}
+
+.footer-col ul li:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: var(--text-light);
+    font-weight: 300;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: var(--primary-color);
+    padding-left: 8px;
+}
+
+.footer-col .social-links a {
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 0 10px 10px 0;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: var(--text-light);
+    transition: all 0.5s ease;
+}
+
+.footer-col .social-links a:hover {
+    color: #24262b;
+    background-color: var(--text-light);
+}
+
+.newsletter-form form {
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--text-muted);
+    margin-bottom: 50px;
+}
+
+.newsletter-form form i {
+    font-size: 18px;
+    margin-right: 10px;
+    color: var(--text-muted);
+}
+
+.newsletter-form form input {
+    width: 100%;
+    background: transparent;
+    color: var(--text-muted);
+    border: 0;
+    outline: none;
+}
+
+.newsletter-form form button {
+    background: transparent;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+}
+
+.newsletter-form form button i {
+    font-size: 22px;
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+}
+
+.newsletter-form form button:hover i {
+    color: var(--primary-color);
+}
+
+.footer-iconTop {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.footer-iconTop a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    background: var(--primary-color);
+    border-radius: 12px;
+    transition: .5s ease;
+}
+
+.footer-iconTop a:hover {
+    box-shadow: 0 0 16px var(--primary-color);
+}
+
+.footer-iconTop a i {
+    font-size: 15px;
+    color: var(--text-dark);
+}

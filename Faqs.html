@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQS</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    
+    <style>
+    
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500&display=swap');
+/****************Header Section****************/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: #C0C0C0;
+    color: #fff;
+}
+
+
+ h1{
+    text-align: center;
+    font-size: 30px;
+ }
+
+ header {
+    background-color: #fff; 
+    padding: 10px 0; 
+}
+
+h3 {
+    color: #FF4545;
+}
+a{
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+section{
+   min-height: 100vh; 
+   width: 80%;
+   margin: 0 auto;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.navbar{
+    width: 90%;
+    padding: 30px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px; 
+    height: auto; 
+    
+}
+
+.brand-img {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    height: 100px;
+}
+
+.brand-img img {
+    width: 150px; 
+    height: auto; 
+}
+.search-bar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #000;
+
+}
+
+.search-bar input {
+    padding: 8px;
+    border-radius: 5px;
+    margin-right: 10px;
+    background: transparent;
+    color: #000;
+    border: 0;
+    outline: none;
+    
+}
+.search-bar i {
+    font-size: 24px;
+    color: #000; 
+}
+
+.navbar {
+    width: 90%;
+    padding: 0 30px; 
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 20px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 15px;
+}
+li a:hover{
+    background: #fff;
+    transition: 0.6s;
+}
+.navbar a:hover{
+    color: #FF4545;
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+
+.dropbtn {
+    background-color: transparent;
+    color: #000;
+    padding: 15px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.dropdown-content {
+    top: 40px;
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+
+.dropdown-content a:hover {
+    background-color: #000;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
+.dropdown-content {
+    
+    transition: display 0.3s ease-in-out; 
+}
+
+.wrapper {
+  max-width: 75%;
+  margin: auto;
+}
+
+.wrapper > p,
+.wrapper > h1 {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.wrapper  h1 {
+  letter-spacing: 3px;
+  color: #000;
+}
+
+.accordion {
+  background-color: white;
+  color: rgba(0, 0, 0, 0.8);
+  cursor: pointer;
+  font-size: 19px;
+  width: 100%;
+  padding: 32px 40px;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.accordion i {
+  font-size: 25px;
+}
+
+.active,
+.accordion:hover {
+  background-color: #f1f7f5;
+}
+.pannel {
+  padding: 0 32px 40px 32px;
+  background-color: white;
+  overflow: hidden;
+  background-color: #f1f7f5;
+  display: none;
+}
+.pannel p {
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 19px;
+  line-height: 24px;
+}
+
+.faq {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  margin: 10px 0;
+}
+.faq.active {
+  border: none;
+}
+
+.foot-container{
+	max-width: 1170px;
+	margin:auto;
+}
+.row{
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.footer{
+	background-color: #24262b;
+    padding: 70px 0;
+    position: relative;
+}
+
+
+.footer-col{
+   width: 25%;
+   padding: 0 15px;
+}
+.footer-col h4{
+	font-size: 18px;
+	color: #ffffff;
+	text-transform: capitalize;
+	margin-bottom: 35px;
+	font-weight: 400;
+	position: relative;
+}
+.footer-col h4::before{
+	content: '';
+	position: absolute;
+	left:0;
+	bottom: -10px;
+	background-color: #FF4545;
+	height: 2px;
+	box-sizing: border-box;
+	width: 50px;
+}
+.footer-col ul li:not(:last-child){
+	margin-bottom: 10px;
+}
+.footer-col ul li a{
+	text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    font-weight: 300;
+    font-size: 17px;
+    padding: 15px;
+}
+.footer-col ul li a:hover {
+    background: transparent;
+    transition: 0.6s;
+    color: #FF4545;
+   
+}
+
+.footer-col .social-links a{
+	display: inline-block;
+	height: 40px;
+	width: 40px;
+	background-color: rgba(255,255,255,0.2);
+	margin:0 10px 10px 0;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 50%;
+	color: #ffffff;
+	transition: all 0.5s ease;
+}
+.footer-col .social-links a:hover{
+	color: #24262b;
+	background-color: #ffffff;
+}
+
+ .newsletter-form form{
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 50px;
+    background: transparent;
+}
+
+.newsletter-form form i{
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.newsletter-form form input{
+    width: 100%;
+    background: transparent;
+    color: #ccc;
+    border: 0;
+    outline: none;
+}
+
+.newsletter-form form button1{
+    background: transparent;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+
+}
+
+.newsletter-form form button1 i{
+    font-size: 16px;
+    color: #ccc;
+
+}
+
+.newsletter-form form button1 a i:hover {
+    background: transparent;
+    transition: 0.6s;
+    color: #FF4545;
+}
+
+.footer-iconTop {
+    position: absolute;
+    top: 10px; 
+    right: 10px; 
+}
+
+.footer-iconTop a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    background: #FF4545;
+    border-radius: 12px;
+    transition: .5s ease;
+}
+
+.footer-iconTop a:hover {
+    box-shadow: 0 0 16px #FF4545;
+}
+
+.footer-iconTop a i {
+    font-size: 15px;
+    color: black;
+}
+
+.copyright{
+    color: #fff;
+    text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <header> 
+        <div class="navbar">
+         <div class="logo">
+             <img src="imga/Utopian-removebg-preview.png" alt="LUXURY Logo">
+         </div>
+
+         <ul>
+          <li><a href="Carhome.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="Company.html">Company</a></li>
+          <li><a href="signup.html">Sign up</a></li>
+                  
+      </ul>
+             <div class="search-bar">
+                 <input type="text" placeholder="Search...">
+                 <i class='bx bx-search-alt-2'></i>
+             </div>
+         </div>
+     </header>
+     <section>
+        <div class="wrapper">
+            <h1>Frequently Asked Questions</h1>
+      
+            <div class="faq">
+              <button class="accordion">
+                What is Utopian Pegasus?
+                <i class='bx bx-chevron-down'></i>
+              </button>
+              <div class="pannel">
+                <p>
+                    Utopian Pegasus is a luxury automotive brand that embodies the spirit of aspiration and boundless freedom. Inspired by the mythical Pegasus, we aim to create vehicles that transcend conventional boundaries and offer an unparalleled driving experience.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                What sets Utopian Pegasus apart?
+                <i class='bx bx-chevron-down'></i>
+              </button>
+              <div class="pannel">
+                <p>
+                    At Utopian Pegasus, we pride ourselves on our commitment to excellence, innovation, and customer satisfaction. Our vehicles are meticulously crafted with the finest materials and cutting-edge technology to deliver unrivaled performance and luxury.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                Are Utopian Pegasus vehicles environmentally friendly?
+                <i class='bx bx-chevron-down'></i>
+              </button>
+              <div class="pannel">
+                <p>
+                    Yes, sustainability is a core value of Utopian Pegasus. We are committed to reducing our environmental impact by incorporating eco-friendly materials and promoting sustainable manufacturing practices in the production of our vehicles.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                Where can I purchase Utopian Pegasus vehicles?
+                <i class='bx bx-chevron-down'></i>
+              </button>
+              <div class="pannel">
+                <p>
+                    Utopian Pegasus vehicles are available for purchase at authorized dealerships worldwide. You can also explore our online showroom and schedule a test drive to experience the luxury and performance of our vehicles firsthand.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                How can I contact Utopian Pegasus for more information?
+                <i class='bx bx-chevron-down'></i>
+              </button>
+              <div class="pannel">
+                <p>
+                    You can contact Utopian Pegasus through our website or visit one of our authorized dealerships. Our dedicated team is always available to answer any questions you may have and provide assistance with your automotive needs.
+                </p>
+              </div>
+            </div>
+      
+            <div class="faq">
+              <button class="accordion">
+                Does Utopian Pegasus provide warranty coverage?
+                <i class='bx bx-chevron-down'></i>
+              </button>
+              <div class="pannel">
+                <p>
+                    Yes, all Utopian Pegasus vehicles come with a comprehensive warranty package to provide peace of mind and protect your investment. Our warranty coverage includes protection against manufacturing defects and mechanical failures.
+                </p>
+              </div>
+            </div>
+            <div class="faq">
+                <button class="accordion">
+                    Can I customize my Utopian Pegasus vehicle?
+                  <i class='bx bx-chevron-down'></i>
+                </button>
+                <div class="pannel">
+                  <p>
+                    Yes, Utopian Pegasus offers a variety of customization options to personalize your vehicle according to your preferences. From exterior paint colors to interior trim materials, you can tailor your vehicle to reflect your unique style and taste.
+                  </p>
+                </div>
+              </div>
+          </div>
+     </section>
+     <br><br><br><br><br><br><br><br><br><br><br><br><br>
+     <footer class="footer">
+        <div class="-foot-container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="Contactform.html">Contact us</a></li>
+                        <li><a href="terms$conditions.html">Terms of Service</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                  <h4>Information</h4>
+                  <ul>
+                      <li><a href="HIW.html">How it works</a></li>
+                      <li><a href="Faqs.html">FAQs</a></li>
+                      <li><a href="privacy.html">Privacy Policy</a></li>
+                      
+                  </ul>
+              </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                      <li><a href="helpcenter.html">Help Center</a></li>
+      
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                  
+                    <div class="newsletter-form">
+                        <h4>Subscribe to Our Newsletter</h4>
+                        <form action="#" method="post">
+                            <i class='bx bxs-envelope'></i>
+                            <input type="email" name="email" placeholder="Your Email Address" required>
+                            <button1 type="submit"><a><i class='bx bx-right-arrow-alt' ></i></a></i></button1>
+                        </form>
+                    </div>
+                    <h4>Follow Us</h4>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+   </footer>
+
+     <script>
+        var acc = document.getElementsByClassName("accordion");
+  var i;
+
+  for (i = 0; i < acc.length; i++) {
+    acc[i].addEventListener("click", function () {
+      this.classList.toggle("active");
+      this.parentElement.classList.toggle("active");
+
+      var pannel = this.nextElementSibling;
+
+      if (pannel.style.display === "block") {
+        pannel.style.display = "none";
+      } else {
+        pannel.style.display = "block";
+      }
+    });
+  }
+     </script>
+</body>
+</html>
