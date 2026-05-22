@@ -7,12 +7,16 @@
   font-family: 'Poppins', sans-serif;
 }
 
-section {
+.shop-page {
+  padding-top: 20px;
+}
+
+.shop-section {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  margin-top: auto;
+  min-height: auto;
+  padding: 40px 20px 80px;
   font-size: 12px;
   font-weight: 500;
 }
@@ -109,9 +113,13 @@ li a:hover{
   color: #FF4545;
 }
 
-.cars{
+.cars {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  max-width: 1400px;
 }
 
 
@@ -313,23 +321,23 @@ ul{
     outline: none;
 }
 
-.newsletter-form form button1{
+.newsletter-form form button {
     background: transparent;
     border: 0;
     outline: none;
     cursor: pointer;
-
+    width: auto;
+    padding: 0;
+    margin: 0;
 }
 
-.newsletter-form form button1 i{
+.newsletter-form form button i {
     font-size: 16px;
     color: #ccc;
-
+    transition: color 0.3s ease;
 }
 
-.newsletter-form form button1 a i:hover {
-    background: transparent;
-    transition: 0.6s;
+.newsletter-form form button:hover i {
     color: #FF4545;
 }
 

@@ -45,7 +45,7 @@
           </div>
           <div class="about-section">
               <h3>History & Achievements</h3>
-              <p>The vision of Utopian Pegasus is to lead the market with cutting-edge technology and sustainable practices, shaping the future of mobility and redefining the art of driving. We envision a world where automotive excellence meets environmental stewardship, where every vehicle embodies the perfect balance of performance, luxury, and sustainability. </p>
+              <p>Since our founding, Utopian Pegasus has earned recognition for design excellence, customer satisfaction, and a growing portfolio of luxury vehicles trusted by drivers worldwide.</p>
               
           </div>
       </div>
@@ -191,7 +191,7 @@
 
 
  <footer class="footer">
-  <div class="-foot-container">
+  <div class="foot-container">
       <div class="row">
           <div class="footer-col">
             <h4>Company</h4>
@@ -213,9 +213,8 @@
             <h4>Support</h4>
             <ul>
                 <li><a href="helpcenter.html">Help Center</a></li>
-                <li><a href="#"></a></li>
-                <li><a href="#"></a></li>
-                <li><a href="#"></a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="signup.html">Sign up</a></li>
             </ul>
         </div>
           
@@ -226,7 +225,7 @@
                   <form action="#" method="post">
                       <i class='bx bxs-envelope'></i>
                       <input type="email" name="email" placeholder="Your Email Address" required>
-                      <button1 type="submit"><a><i class='bx bx-right-arrow-alt' ></i></a></i></button1>
+                      <button type="submit" aria-label="Subscribe"><i class='bx bx-right-arrow-alt'></i></button>
                   </form>
               </div>
               <h4>Follow Us</h4>
@@ -246,53 +245,6 @@
   </div>
 </footer>
 
-<script src ="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script> 
- <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
-
-<script>
-const textarea = document.querySelector('.chatbox-message-input')
-const chatboxForm = document.querySelector('.chatbox-message-form')
-
-textarea.addEventListener('input', function () {
-	let line = textarea.value.split('\n').length
-
-	if(textarea.rows < 6 || line < 6) {
-		textarea.rows = line
-	}
-
-	if(textarea.rows > 1) {
-		chatboxForm.style.alignItems = 'flex-end'
-	} else {
-		chatboxForm.style.alignItems = 'center'
-	}
-})
-
-
-
-
-const chatboxToggle = document.querySelector('.chatbox-toggle')
-const chatboxMessage = document.querySelector('.chatbox-message-wrapper')
-
-chatboxToggle.addEventListener('click', function () {
-	chatboxMessage.classList.toggle('show')
-})
-
-
-
-
-const dropdownToggle = document.querySelector('.chatbox-message-dropdown-toggle')
-const dropdownMenu = document.querySelector('.chatbox-message-dropdown-menu')
-
-dropdownToggle.addEventListener('click', function () {
-	dropdownMenu.classList.toggle('show')
-})
-
-document.addEventListener('click', function (e) {
-	if(!e.target.matches('.chatbox-message-dropdown, .chatbox-message-dropdown *')) {
-		dropdownMenu.classList.remove('show')
-	}
-})
-
-</script>
+<script src="JS/chatbox.js"></script>
 </body>
 </html>

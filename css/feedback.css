@@ -347,7 +347,7 @@ li a:hover{
     outline: none;
 }
 
-.newsletter-form form button1{
+.newsletter-form form button{
     background: transparent;
     border: 0;
     outline: none;
@@ -355,13 +355,13 @@ li a:hover{
 
 }
 
-.newsletter-form form button1 i{
+.newsletter-form form button i{
     font-size: 16px;
     color: #ccc;
 
 }
 
-.newsletter-form form button1 a i:hover {
+.newsletter-form form button a i:hover {
     background: transparent;
     transition: 0.6s;
     color: #FF4545;
